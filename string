@@ -1,0 +1,186 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "3bdfa0f7-82a3-4bf6-aecd-27f0050e0e89",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello jyothi\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"jyothi\"\n",
+    "def greet():\n",
+    "   print(\"Hello\",name)\n",
+    "greet()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "eec38175-0d8c-4b96-92e4-1e8e28aabe62",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "hi mayuri\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"mayuri\"\n",
+    "def greet():\n",
+    "    print(\"hi\",name)\n",
+    "greet()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "d9ab246f-566d-4a0e-8505-549b6c26e090",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "30\n"
+     ]
+    }
+   ],
+   "source": [
+    "def add(a,b):\n",
+    "    return a+b\n",
+    "print(add(10,20))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "d1e7fc0a-2f4a-43eb-b79a-91f2a6311767",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "30\n",
+      "60\n"
+     ]
+    }
+   ],
+   "source": [
+    "def add(a,b,c=0):\n",
+    "    return a+b+c\n",
+    "print(add(10,20))\n",
+    "print(add(10,20,30))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "8c758231-ae62-4814-8401-cb67bdda851b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "0\n",
+      "6000\n"
+     ]
+    }
+   ],
+   "source": [
+    "def multiply(a,b,c=0):\n",
+    "    return a*b*c\n",
+    "print(add(10,20))\n",
+    "print(add(10,20,30))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "0c656a11-caf8-4592-986f-3643fb586f8e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "30\n",
+      "60\n",
+      "100\n",
+      "150\n"
+     ]
+    }
+   ],
+   "source": [
+    "def add(*numbers):\n",
+    "    print(sum(numbers))\n",
+    "add(10,20)\n",
+    "add(10,20,30)\n",
+    "add(10,20,30,40,)\n",
+    "add(10,20,30,40,50)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "fccaf1a7-02c4-4550-9a04-cbb956e54f3f",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax (4112211055.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[21]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mdef student(*pass marks):\u001b[39m\n                 ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax\n"
+     ]
+    }
+   ],
+   "source": [
+    "def student(*pass marks):\n",
+    "     print(sum(pass marks))\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1fc09c84-bb4f-4393-bab0-bf1aaf4252fb",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
